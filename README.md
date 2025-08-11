@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/saksham00codes/saksham00codes/blob/main/assets/welcome-banner.gif" alt="Welcome Banner" width="600"/>
+  <img src="https://github.com/Saksham00codes/Saksham00codes/blob/master/github_banner.gif" alt="Welcome Banner" />
 </p>
 
 # 👋 Hi there, I'm Saksham!
